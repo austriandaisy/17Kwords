@@ -1,0 +1,12 @@
+a,A1,jakiś / pewien
+about,A1,o / około / w sprawie
+above,A1,powyżej / nad
+across,A1,przez / po drugiej stronie
+actually,A1,właściwie / naprawdę
+add,A1,dodać
+afraid,A1,przestraszony / obawiający się
+after,A1,po
+again,A1,znowu / ponownie
+against,A1,przeciwko / o
+age,A1,wiek / starzeć się
+ago,A1,temu
