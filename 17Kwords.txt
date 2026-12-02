@@ -1,4 +1,4 @@
-a,A1,jakiś / pewien
+﻿a,A1,jakiś / pewien
 about,A1,o / około / w sprawie
 above,A1,powyżej / nad
 across,A1,przez / po drugiej stronie
