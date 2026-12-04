@@ -17038,5 +17038,3 @@ woodwind,SPEC,instrumenty dęte drewniane
 yucca,SPEC,juka
 zoning,SPEC,strefowanie / podział na strefy
 chinese,A1,chiński
-Malpa,A1,KON
-Git,A1,HUBTEST
