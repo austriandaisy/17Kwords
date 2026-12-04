@@ -13129,7 +13129,6 @@ unease,C1,niepokój / zakłopotanie
 uneasiness,C1,niepokój / zakłopotanie
 unending,C1,niekończący się
 unevenly,C1,nierówno
-unforeseen,C1,nieprzewidziany
 unforgivable,C1,niewybaczalny
 unforgiving,C1,bezlitosny / nieprzejednany
 unfounded,C1,bezpodstawny
